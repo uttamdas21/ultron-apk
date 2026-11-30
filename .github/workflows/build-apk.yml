@@ -19,12 +19,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Accept Android Licenses & Install SDK 34
-        run: |
-          SDKMANAGER=$(find /usr/local/lib/android/sdk -name "sdkmanager" -type f 2>/dev/null | head -n 1)
-          echo "Using sdkmanager: $SDKMANAGER"
-          yes | "$SDKMANAGER" --sdk_root=/usr/local/lib/android/sdk --licenses > /dev/null || true
-          "$SDKMANAGER" --sdk_root=/usr/local/lib/android/sdk "platforms;android-34" "build-tools;34.0.0"
       - name: Setup Gradle 8.7
         uses: gradle/gradle-build-action@v3
         with:
