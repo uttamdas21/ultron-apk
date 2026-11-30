@@ -1,3 +1,4 @@
+
 package com.example.ultronapk;
 
 import android.os.Bundle;
@@ -10,7 +11,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
     private WebView webView;
-    private static final String TARGET_URL = "https://ultron-app-rosy.vercel.app"\;
+    private static final String TARGET_URL = "https://ultron-app-rosy.vercel.app";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
